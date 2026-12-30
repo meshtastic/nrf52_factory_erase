@@ -13,7 +13,7 @@ def readProps(prefsLoc):
         long="unset",
     )
 
-    # Try to find current build SHA if if the workspace is clean.  This could fail if git is not installed
+    # Try to find current build SHA if the workspace is clean.  This could fail if git is not installed
     try:
         sha = (
             subprocess.check_output(["git", "rev-parse", "--short", "HEAD"])
