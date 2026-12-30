@@ -33,7 +33,7 @@ void setup()
   // Initialize Internal File System
   InternalFS.begin();
 
-  Serial.print("Formating ... ");
+  Serial.print("Formatting ... ");
   delay(1); // for message appear on monitor
 
   // Format
